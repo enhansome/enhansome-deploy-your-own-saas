@@ -6,7 +6,7 @@
         {
           "node_type": "item",
           "title": "Algo VPN",
-          "description": "Set of Ansible scripts that simplify the setup of a personal Wireguard and IPsec VPN. 30497 🟢 5h",
+          "description": "Set of Ansible scripts that simplify the setup of a personal Wireguard and IPsec VPN. 30586 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -15,11 +15,11 @@
             "id": 58842707,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T15:50:55Z",
-            "open_issues": 80,
+            "last_commit": "2026-12-31T08:25:22Z",
+            "open_issues": 88,
             "owner": "trailofbits",
             "repo": "algo",
-            "stars": 30497,
+            "stars": 30587,
             "topics": [
               "ansible",
               "encryption",
@@ -39,7 +39,7 @@
         {
           "node_type": "item",
           "title": "OpenVPN",
-          "description": "Full-featured open source VPN solution. 14906 🟢 2h",
+          "description": "Full-featured open source VPN solution. 15070 🟢 12h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -48,11 +48,11 @@
             "id": 4151993,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T15:26:01Z",
-            "open_issues": 245,
+            "last_commit": "2027-01-02T00:00:35Z",
+            "open_issues": 289,
             "owner": "OpenVPN",
             "repo": "openvpn",
-            "stars": 14906,
+            "stars": 15068,
             "topics": [
               "security",
               "vpn"
@@ -63,7 +63,7 @@
         {
           "node_type": "item",
           "title": "dockovpn.io",
-          "description": "Stateless OpenVPN dockerized server which doesn't require persistent storage. 1429 🔴 2y",
+          "description": "Stateless OpenVPN dockerized server which doesn't require persistent storage. 1430 🔴 2y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -73,10 +73,10 @@
             "language": "Shell",
             "license": "GPL-2.0",
             "last_commit": "2024-06-30T10:38:41Z",
-            "open_issues": 81,
+            "open_issues": 82,
             "owner": "dockovpn",
             "repo": "dockovpn",
-            "stars": 1429,
+            "stars": 1430,
             "topics": [
               "docker",
               "docker-image",
@@ -101,7 +101,7 @@
         {
           "node_type": "item",
           "title": "Koel",
-          "description": "Simple web-based personal audio streaming service. 17364 🟢 15h",
+          "description": "Simple web-based personal audio streaming service. 17403 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -110,11 +110,11 @@
             "id": 47495360,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-12-01T23:12:20Z",
-            "open_issues": 11,
+            "last_commit": "2027-01-01T19:48:29Z",
+            "open_issues": 19,
             "owner": "koel",
             "repo": "koel",
-            "stars": 17364,
+            "stars": 17404,
             "topics": [
               "audio",
               "hacktoberfest",
@@ -130,7 +130,7 @@
         {
           "node_type": "item",
           "title": "Audiobookshelf",
-          "description": "Audiobook and podcast server. 15190 🟢 16h",
+          "description": "Audiobook and podcast server. 15542 🟢 14h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -139,11 +139,11 @@
             "id": 397401267,
             "language": "JavaScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T22:24:08Z",
-            "open_issues": 1311,
-            "owner": "advplyr",
+            "last_commit": "2027-01-01T22:25:54Z",
+            "open_issues": 1210,
+            "owner": "audiobookshelf",
             "repo": "audiobookshelf",
-            "stars": 15190,
+            "stars": 15551,
             "topics": [
               "audiobook-manager",
               "audiobooks",
@@ -157,24 +157,23 @@
         {
           "node_type": "item",
           "title": "Mopidy",
-          "description": "Extensible music server. 8618 🟢 1d",
+          "description": "Extensible music server. 8621 🟢 2h",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Mopidy is an extensible music server written in Python",
+            "description": "Extensible music server written in Python",
             "homepage": "https://mopidy.com",
             "id": 447036,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:44:41Z",
-            "open_issues": 174,
+            "last_commit": "2027-01-01T17:34:52Z",
+            "open_issues": 149,
             "owner": "mopidy",
             "repo": "mopidy",
-            "stars": 8618,
+            "stars": 8622,
             "topics": [
               "mopidy",
-              "music-player",
-              "python"
+              "music-server"
             ]
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -182,7 +181,7 @@
         {
           "node_type": "item",
           "title": "Black Candy",
-          "description": "Music streaming server with web UI and iOS/Android apps. 4440 🟢 13d",
+          "description": "Music streaming server with web UI and iOS/Android apps. 4464 🟠 1mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -192,10 +191,10 @@
             "language": "Ruby",
             "license": "MIT",
             "last_commit": "2026-11-19T06:04:30Z",
-            "open_issues": 31,
+            "open_issues": 34,
             "owner": "blackcandy-org",
             "repo": "blackcandy",
-            "stars": 4440,
+            "stars": 4464,
             "topics": [
               "audio",
               "hotwire",
@@ -213,7 +212,7 @@
         {
           "node_type": "item",
           "title": "AzuraCast",
-          "description": "Web radio management suite, with a modern web app. 4126 🟢 20h",
+          "description": "Web radio management suite, with a modern web app. 4163 🟢 17h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -222,11 +221,11 @@
             "id": 57463067,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T18:35:40Z",
-            "open_issues": 46,
+            "last_commit": "2027-01-02T00:03:47Z",
+            "open_issues": 49,
             "owner": "AzuraCast",
             "repo": "AzuraCast",
-            "stars": 4126,
+            "stars": 4163,
             "topics": [
               "icecast",
               "liquidsoap",
@@ -243,7 +242,7 @@
         {
           "node_type": "item",
           "title": "Ampache",
-          "description": "Web based audio/video streaming application and file manager. 3847 🟢 3h",
+          "description": "Web based audio/video streaming application and file manager. 3855 🟢 14h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -252,11 +251,11 @@
             "id": 8933498,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T11:34:38Z",
-            "open_issues": 148,
+            "last_commit": "2026-12-31T23:41:30Z",
+            "open_issues": 131,
             "owner": "ampache",
             "repo": "ampache",
-            "stars": 3847,
+            "stars": 3855,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -270,7 +269,7 @@
         {
           "node_type": "item",
           "title": "Immich",
-          "description": "High performance photo and video solution with familiar UI. 120692 🟢 59m",
+          "description": "High performance photo and video solution with familiar UI. 125000 🟢 40m",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -279,11 +278,11 @@
             "id": 455229168,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T15:57:58Z",
-            "open_issues": 665,
+            "last_commit": "2027-01-01T23:55:26Z",
+            "open_issues": 733,
             "owner": "immich-app",
             "repo": "immich",
-            "stars": 120703,
+            "stars": 125043,
             "topics": [
               "backup-tool",
               "flutter",
@@ -308,7 +307,7 @@
         {
           "node_type": "item",
           "title": "PhotoPrism",
-          "description": "Personal photo management with Ai classification and lots of features. 40504 🟢 6h",
+          "description": "Personal photo management with Ai classification and lots of features. 40609 🟢 23h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -317,11 +316,11 @@
             "id": 119160553,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T15:35:21Z",
-            "open_issues": 463,
+            "last_commit": "2027-01-01T20:40:12Z",
+            "open_issues": 465,
             "owner": "photoprism",
             "repo": "photoprism",
-            "stars": 40505,
+            "stars": 40611,
             "topics": [
               "ai",
               "golang",
@@ -338,7 +337,7 @@
         {
           "node_type": "item",
           "title": "Lychee",
-          "description": "Upload, manage and share photos like from a native application. 6358 🔴 4y",
+          "description": "Upload, manage and share photos like from a native application. 6353 🔴 4y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -351,7 +350,7 @@
             "open_issues": 0,
             "owner": "electerious",
             "repo": "Lychee",
-            "stars": 6358,
+            "stars": 6352,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -359,7 +358,7 @@
         {
           "node_type": "item",
           "title": "Piwigo",
-          "description": "PHP image gallery. 3891 🟢 2d",
+          "description": "PHP image gallery. 3900 🟢 1m",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -368,11 +367,11 @@
             "id": 39682214,
             "language": "PHP",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T04:48:31Z",
-            "open_issues": 754,
+            "last_commit": "2027-01-01T20:00:07Z",
+            "open_issues": 744,
             "owner": "Piwigo",
             "repo": "Piwigo",
-            "stars": 3891,
+            "stars": 3899,
             "topics": [
               "cms",
               "image-gallery",
@@ -391,7 +390,7 @@
         {
           "node_type": "item",
           "title": "Pinry",
-          "description": "Your own Pinterest with boards and tags. 3443 🟢 5d",
+          "description": "Your own Pinterest with boards and tags. 3446 🟢 9d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -400,11 +399,11 @@
             "id": 8568252,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-26T15:06:11Z",
-            "open_issues": 66,
+            "last_commit": "2026-12-23T13:29:25Z",
+            "open_issues": 67,
             "owner": "pinry",
             "repo": "pinry",
-            "stars": 3443,
+            "stars": 3446,
             "topics": [
               "django",
               "huaban",
@@ -421,7 +420,7 @@
         {
           "node_type": "item",
           "title": "Chevereto",
-          "description": "Powerful and fast image hosting script that allows you to create your very own image hosting website in just minutes. 1021 🟢 29d",
+          "description": "Powerful and fast image hosting script that allows you to create your very own image hosting website in just minutes. 1044 🟢 3d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -430,11 +429,11 @@
             "id": 572500643,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-02T20:43:08Z",
+            "last_commit": "2026-12-29T12:21:29Z",
             "open_issues": 6,
             "owner": "chevereto",
             "repo": "chevereto",
-            "stars": 1021,
+            "stars": 1044,
             "topics": [
               "aws-s3",
               "chunked-uploads",
@@ -469,7 +468,7 @@
         {
           "node_type": "item",
           "title": "Calibre",
-          "description": "E-book manager packed with all you need features including server, viewer, editor and more. 26607 🟢 3h",
+          "description": "E-book manager packed with all you need features including server, viewer, editor and more. 26929 🟢 5m",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -478,11 +477,11 @@
             "id": 10332822,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T11:16:49Z",
-            "open_issues": 6,
+            "last_commit": "2027-01-01T16:09:56Z",
+            "open_issues": 17,
             "owner": "kovidgoyal",
             "repo": "calibre",
-            "stars": 26607,
+            "stars": 26930,
             "topics": [
               "calibre",
               "ebook",
@@ -501,7 +500,7 @@
         {
           "node_type": "item",
           "title": "Calibre-Web",
-          "description": "Web UI for Calibre database. 18641 🟢 3d",
+          "description": "Web UI for Calibre database. 18788 🟢 19d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -510,11 +509,11 @@
             "id": 40089578,
             "language": "Fluent",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T14:21:49Z",
-            "open_issues": 417,
+            "last_commit": "2026-12-13T05:58:52Z",
+            "open_issues": 462,
             "owner": "janeczku",
             "repo": "calibre-web",
-            "stars": 18642,
+            "stars": 18791,
             "topics": [
               "calibre",
               "ebook",
@@ -528,7 +527,7 @@
         {
           "node_type": "item",
           "title": "COPS",
-          "description": "Calibre OPDS and HTML server. 1488 🔴 2y",
+          "description": "Calibre OPDS and HTML server. 1489 🔴 2y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -541,7 +540,7 @@
             "open_issues": 103,
             "owner": "seblucas",
             "repo": "cops",
-            "stars": 1488,
+            "stars": 1489,
             "topics": [
               "ebook",
               "ebook-manager",
@@ -561,7 +560,7 @@
         {
           "node_type": "item",
           "title": "Nocodb",
-          "description": "Airtable alternative could be based on top of MySQL, PostgreSQL, SQL Server, SQLite & MariaDB with solid GUI 65670 🟢 24m",
+          "description": "Airtable alternative could be based on top of MySQL, PostgreSQL, SQL Server, SQLite & MariaDB with solid GUI 65881 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -570,11 +569,11 @@
             "id": 108761645,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T14:52:12Z",
-            "open_issues": 201,
+            "last_commit": "2026-12-31T10:55:01Z",
+            "open_issues": 224,
             "owner": "nocodb",
             "repo": "nocodb",
-            "stars": 65671,
+            "stars": 65883,
             "topics": [
               "airtable",
               "airtable-alternative",
@@ -597,7 +596,7 @@
         {
           "node_type": "item",
           "title": "Baserow",
-          "description": "Your own API-focused Airtable with plugins. 6419 🟢 8m",
+          "description": "Your own API-focused Airtable with plugins. 6636 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -606,11 +605,11 @@
             "id": 281073868,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T15:58:01Z",
-            "open_issues": 1198,
+            "last_commit": "2027-01-01T18:02:10Z",
+            "open_issues": 1277,
             "owner": "baserow",
             "repo": "baserow",
-            "stars": 6420,
+            "stars": 6637,
             "topics": [
               "airtable",
               "airtable-alternative",
@@ -635,7 +634,7 @@
         {
           "node_type": "item",
           "title": "ONLYOFFICE CE",
-          "description": "Private cloud office with collaboration features. CE version distributed as Docker image. 5856 🟢 19d",
+          "description": "Private cloud office with collaboration features. CE version distributed as Docker image. 6107 🟠 1mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -645,10 +644,10 @@
             "language": null,
             "license": "AGPL-3.0",
             "last_commit": "2026-11-13T11:50:06Z",
-            "open_issues": 482,
+            "open_issues": 490,
             "owner": "ONLYOFFICE",
             "repo": "DesktopEditors",
-            "stars": 5857,
+            "stars": 6108,
             "topics": [
               "collaboration",
               "desktop",
@@ -671,7 +670,7 @@
         {
           "node_type": "item",
           "title": "Collabora",
-          "description": "LibreOffice in the cloud with collaboration features. 3411 🟢 10d",
+          "description": "LibreOffice in the cloud with collaboration features. 3427 🟢 14d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -680,11 +679,11 @@
             "id": 300155217,
             "language": "Shell",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-21T16:59:05Z",
-            "open_issues": 880,
+            "last_commit": "2026-12-18T10:54:09Z",
+            "open_issues": 916,
             "owner": "CollaboraOnline",
             "repo": "online",
-            "stars": 3411,
+            "stars": 3426,
             "topics": [
               "android",
               "cpp",
@@ -739,20 +738,20 @@
         {
           "node_type": "item",
           "title": "Memos",
-          "description": "Memo hub with knowledge management and socialization. 64834 🟢 1h",
+          "description": "Memo hub with knowledge management and socialization. 65411 🟢 6m",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
             "homepage": "https://usememos.com",
             "id": 436297812,
-            "language": "TypeScript",
+            "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-02T13:00:47Z",
-            "open_issues": 79,
+            "last_commit": "2027-01-02T01:00:44Z",
+            "open_issues": 93,
             "owner": "usememos",
             "repo": "memos",
-            "stars": 64835,
+            "stars": 65419,
             "topics": [
               "docker",
               "foss",
@@ -775,7 +774,7 @@
         {
           "node_type": "item",
           "title": "Leanote",
-          "description": "Your own Evernote. 11664 🔴 3y",
+          "description": "Your own Evernote. 11659 🔴 3y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -788,7 +787,7 @@
             "open_issues": 517,
             "owner": "leanote",
             "repo": "leanote",
-            "stars": 11664,
+            "stars": 11659,
             "topics": [
               "evernote",
               "leanote"
@@ -809,7 +808,7 @@
             "language": "JavaScript",
             "license": "AGPL-3.0",
             "last_commit": "2025-10-02T02:51:07Z",
-            "open_issues": 360,
+            "open_issues": 361,
             "owner": "hackmdio",
             "repo": "codimd",
             "stars": 10167,
@@ -827,7 +826,7 @@
         {
           "node_type": "item",
           "title": "Standard Notes",
-          "description": "Clean and simple web app with E2E encryption, extensions and clients. How to self-host tutorial 6745 🟢 1d",
+          "description": "Clean and simple web app with E2E encryption, extensions and clients. How to self-host tutorial 6795 🟢 17h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -836,11 +835,11 @@
             "id": 75675698,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T19:11:35Z",
-            "open_issues": 101,
+            "last_commit": "2026-12-31T21:23:16Z",
+            "open_issues": 104,
             "owner": "standardnotes",
             "repo": "app",
-            "stars": 6746,
+            "stars": 6795,
             "topics": [
               "encrypted",
               "evernote",
@@ -857,7 +856,7 @@
         {
           "node_type": "item",
           "title": "Bangle.io",
-          "description": "Web only WYSIWYG note taking app that saves notes locally in markdown. 1236 🟢 1d",
+          "description": "Web only WYSIWYG note taking app that saves notes locally in markdown. 1238 🟢 15d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -866,11 +865,11 @@
             "id": 323793116,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T18:49:00Z",
-            "open_issues": 32,
+            "last_commit": "2026-12-16T18:15:30Z",
+            "open_issues": 27,
             "owner": "bangle-io",
             "repo": "bangle-io",
-            "stars": 1236,
+            "stars": 1238,
             "topics": [
               "knowledge-graph",
               "local-first",
@@ -889,7 +888,7 @@
         {
           "node_type": "item",
           "title": "TinyList",
-          "description": "Your own Google Keep. Simple and clean. 133 🟠 9mo",
+          "description": "Your own Google Keep. Simple and clean. 133 🟠 10mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -916,7 +915,7 @@
         {
           "node_type": "item",
           "title": "Hoarder",
-          "description": "Bookmark-everything app with AI-based tagging and full text search. 31004 🟢 2d",
+          "description": "Bookmark-everything app with AI-based tagging and full text search. 31646 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -925,11 +924,11 @@
             "id": 753589979,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T19:40:40Z",
-            "open_issues": 745,
+            "last_commit": "2027-01-02T00:38:36Z",
+            "open_issues": 757,
             "owner": "karakeep-app",
             "repo": "karakeep",
-            "stars": 31008,
+            "stars": 31660,
             "topics": [
               "bookmark-manager",
               "bookmarks",
@@ -945,7 +944,7 @@
         {
           "node_type": "item",
           "title": "Linkding",
-          "description": "Simple bookmarks with tags and neat UI. 11493 🟢 19d",
+          "description": "Simple bookmarks with tags and neat UI. 11573 🟢 9d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -954,11 +953,11 @@
             "id": 194212327,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-13T13:40:47Z",
-            "open_issues": 275,
+            "last_commit": "2026-12-23T02:10:20Z",
+            "open_issues": 304,
             "owner": "sissbruecker",
             "repo": "linkding",
-            "stars": 11493,
+            "stars": 11577,
             "topics": [
               "bookmark-manager",
               "bookmark-service",
@@ -971,7 +970,7 @@
         {
           "node_type": "item",
           "title": "LinkAce",
-          "description": "Bookmark archive with tags, lists and sharing features. 3354 🟢 2d",
+          "description": "Bookmark archive with tags, lists and sharing features. 3361 🟢 4d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -980,11 +979,11 @@
             "id": 145748938,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T01:02:28Z",
-            "open_issues": 60,
+            "last_commit": "2026-12-28T08:34:17Z",
+            "open_issues": 53,
             "owner": "Kovah",
             "repo": "LinkAce",
-            "stars": 3354,
+            "stars": 3361,
             "topics": [
               "archive",
               "archiving",
@@ -1005,7 +1004,7 @@
         {
           "node_type": "item",
           "title": "xBrowserSync",
-          "description": "Secure and anonymous bookmarking server with browser plugins and mobile app. 1738 🟠 8mo",
+          "description": "Secure and anonymous bookmarking server with browser plugins and mobile app. 1741 🟠 9mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1018,7 +1017,7 @@
             "open_issues": 153,
             "owner": "xbrowsersync",
             "repo": "app",
-            "stars": 1738,
+            "stars": 1741,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -1026,7 +1025,7 @@
         {
           "node_type": "item",
           "title": "Unmark",
-          "description": "Application for bookmarks. 1632 🟠 1mo",
+          "description": "Application for bookmarks. 1632 🟢 3d",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -1035,7 +1034,7 @@
             "id": 15537771,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-16T13:54:15Z",
+            "last_commit": "2026-12-28T16:14:51Z",
             "open_issues": 14,
             "owner": "cdevroe",
             "repo": "unmark",
@@ -1051,7 +1050,7 @@
         {
           "node_type": "item",
           "title": "Nextcloud Bookmarks",
-          "description": "Bookmark app for Nextcloud with browser plugins, mobile and desktop apps. 1226 🟢 7h",
+          "description": "Bookmark app for Nextcloud with browser plugins, mobile and desktop apps. 1237 🟢 14h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1060,11 +1059,11 @@
             "id": 9332725,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T07:36:54Z",
-            "open_issues": 92,
+            "last_commit": "2027-01-02T00:25:19Z",
+            "open_issues": 107,
             "owner": "nextcloud",
             "repo": "bookmarks",
-            "stars": 1226,
+            "stars": 1237,
             "topics": [
               "bookmark",
               "bookmark-manager",
@@ -1081,20 +1080,20 @@
         {
           "node_type": "item",
           "title": "Briefkasten",
-          "description": "Bookmark web app with REST API, OAuth, drag-n-drop and browser extension. 1179 🟢 1mo",
+          "description": "Bookmark web app with REST API, OAuth, drag-n-drop and browser extension. 1181 🟠 2mo",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "📮 Self hosted bookmarking app",
-            "homepage": "https://briefkastenhq.com",
+            "homepage": null,
             "id": 488700552,
             "language": "Svelte",
             "license": "MIT",
             "last_commit": "2026-11-01T15:27:05Z",
-            "open_issues": 1,
+            "open_issues": 5,
             "owner": "ndom91",
             "repo": "briefkasten",
-            "stars": 1179,
+            "stars": 1181,
             "topics": [
               "bookmarks",
               "nextjs",
@@ -1118,7 +1117,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2025-04-10T18:35:21Z",
-            "open_issues": 27,
+            "open_issues": 29,
             "owner": "fr0tt",
             "repo": "benotes",
             "stars": 865,
@@ -1170,7 +1169,7 @@
         {
           "node_type": "item",
           "title": "Yourls",
-          "description": "Customizable, URL shortener in PHP. Detailed stats, analytics, plugins, and more included. 12331 🟢 3d",
+          "description": "Customizable, URL shortener in PHP. Detailed stats, analytics, plugins, and more included. 12336 🟢 10d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1179,11 +1178,11 @@
             "id": 5508585,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:26:34Z",
-            "open_issues": 56,
+            "last_commit": "2026-12-21T20:57:12Z",
+            "open_issues": 47,
             "owner": "YOURLS",
             "repo": "YOURLS",
-            "stars": 12331,
+            "stars": 12336,
             "topics": [
               "link-shortener",
               "php",
@@ -1200,7 +1199,7 @@
         {
           "node_type": "item",
           "title": "Kutt",
-          "description": "Modern URL shortener with support for custom domains. 11231 🟠 1mo",
+          "description": "Modern URL shortener with support for custom domains. 11273 🟢 3d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1209,11 +1208,11 @@
             "id": 121380371,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-19T07:55:33Z",
-            "open_issues": 98,
+            "last_commit": "2026-12-28T16:26:26Z",
+            "open_issues": 105,
             "owner": "thedevs-network",
             "repo": "kutt",
-            "stars": 11231,
+            "stars": 11273,
             "topics": [
               "link-shortener",
               "shorten-urls",
@@ -1227,7 +1226,7 @@
         {
           "node_type": "item",
           "title": "Shlink",
-          "description": "URL shortener with neat UI, API and analytics. 5458 🟢 10d",
+          "description": "URL shortener with neat UI, API and analytics. 5510 🟢 12d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1236,11 +1235,11 @@
             "id": 55801807,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-22T12:18:47Z",
-            "open_issues": 18,
-            "owner": "shlinkio",
+            "last_commit": "2026-12-20T11:20:37Z",
+            "open_issues": 17,
+            "owner": "getshlink",
             "repo": "shlink",
-            "stars": 5458,
+            "stars": 5510,
             "topics": [
               "laminas",
               "mezzio",
@@ -1288,7 +1287,7 @@
         {
           "node_type": "item",
           "title": "Radicale",
-          "description": "Small CalDAV and CardDAV server made with Python. Simple file storage and plugins 5274 🟢 7h",
+          "description": "Small CalDAV and CardDAV server made with Python. Simple file storage and plugins 5361 🟢 14h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1297,11 +1296,11 @@
             "id": 2189967,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T06:54:30Z",
-            "open_issues": 14,
+            "last_commit": "2027-01-01T00:24:58Z",
+            "open_issues": 4,
             "owner": "Kozea",
             "repo": "Radicale",
-            "stars": 5275,
+            "stars": 5363,
             "topics": [
               "caldav",
               "carddav",
@@ -1314,7 +1313,7 @@
         {
           "node_type": "item",
           "title": "Sabre",
-          "description": "CardDAV, CalDAV and WebDAV server made with PHP. 3389 🟢 28d",
+          "description": "CardDAV, CalDAV and WebDAV server made with PHP. 3418 🟢 24d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1323,11 +1322,11 @@
             "id": 3564353,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-03T19:52:05Z",
-            "open_issues": 118,
+            "last_commit": "2026-12-07T20:59:12Z",
+            "open_issues": 123,
             "owner": "sabre-io",
             "repo": "Baikal",
-            "stars": 3389,
+            "stars": 3418,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -1362,7 +1361,7 @@
         {
           "node_type": "item",
           "title": "Syncthing",
-          "description": "Continuous file synchronization program. 91171 🟢 22h",
+          "description": "Continuous file synchronization program. 92424 🟢 5h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1371,11 +1370,11 @@
             "id": 14712850,
             "language": "Go",
             "license": "MPL-2.0",
-            "last_commit": "2026-12-01T16:40:13Z",
-            "open_issues": 410,
+            "last_commit": "2027-01-02T01:03:23Z",
+            "open_issues": 409,
             "owner": "syncthing",
             "repo": "syncthing",
-            "stars": 91175,
+            "stars": 92435,
             "topics": [
               "go",
               "p2p",
@@ -1388,7 +1387,7 @@
         {
           "node_type": "item",
           "title": "MinIO",
-          "description": "Object storage server compatible with Amazon S3 APIs. 61301 🟠 7mo",
+          "description": "Object storage server compatible with Amazon S3 APIs. 61304 🟠 8mo",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -1398,10 +1397,10 @@
             "language": "Go",
             "license": "AGPL-3.0",
             "last_commit": "2026-04-24T17:54:39Z",
-            "open_issues": 78,
+            "open_issues": 77,
             "owner": "minio",
             "repo": "minio",
-            "stars": 61301,
+            "stars": 61303,
             "topics": [
               "amazon-s3",
               "cloud",
@@ -1422,7 +1421,7 @@
         {
           "node_type": "item",
           "title": "Nextcloud",
-          "description": "Enhanced OwnCloud fork with tons of additional services like calendars, mail, contacts, video calls, etc . 37704 🟢 4m",
+          "description": "Enhanced OwnCloud fork with tons of additional services like calendars, mail, contacts, video calls, etc . 38131 🟢 14h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1431,11 +1430,11 @@
             "id": 60243197,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T15:55:11Z",
-            "open_issues": 3194,
+            "last_commit": "2027-01-02T00:17:06Z",
+            "open_issues": 2977,
             "owner": "nextcloud",
             "repo": "server",
-            "stars": 37705,
+            "stars": 38140,
             "topics": [
               "cloud",
               "collaboration",
@@ -1464,7 +1463,7 @@
         {
           "node_type": "item",
           "title": "Filestash",
-          "description": "Easily turn popular backends like SFTP, S3, GitHub etc into web-based file manager 14949 🟢 4d",
+          "description": "Easily turn popular backends like SFTP, S3, GitHub etc into web-based file manager 15006 🟢 3d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1473,11 +1472,11 @@
             "id": 94173064,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T14:41:17Z",
-            "open_issues": 135,
+            "last_commit": "2027-01-01T16:27:41Z",
+            "open_issues": 141,
             "owner": "mickael-kerjean",
             "repo": "filestash",
-            "stars": 14949,
+            "stars": 15007,
             "topics": [
               "archiving",
               "azure",
@@ -1505,7 +1504,7 @@
         {
           "node_type": "item",
           "title": "OwnCloud",
-          "description": "Personal cloud which runs on your own server. 8853 🟢 2d",
+          "description": "Personal cloud which runs on your own server. 8859 🟢 2h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1514,11 +1513,11 @@
             "id": 5550552,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T04:38:33Z",
-            "open_issues": 148,
+            "last_commit": "2027-01-01T11:35:59Z",
+            "open_issues": 159,
             "owner": "owncloud",
             "repo": "core",
-            "stars": 8853,
+            "stars": 8860,
             "topics": [
               "enterprise",
               "federated",
@@ -1541,7 +1540,7 @@
         {
           "node_type": "item",
           "title": "Teedy",
-          "description": "Lightweight document management system with workflows 2576 🟢 8d",
+          "description": "Lightweight document management system with workflows 2576 🟠 1mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1551,10 +1550,10 @@
             "language": "JavaScript",
             "license": "GPL-2.0",
             "last_commit": "2026-11-23T20:40:32Z",
-            "open_issues": 109,
+            "open_issues": 113,
             "owner": "sismics",
             "repo": "docs",
-            "stars": 2576,
+            "stars": 2575,
             "topics": [
               "cloud",
               "dms",
@@ -1591,11 +1590,11 @@
             "id": 20619036,
             "language": "Shell",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T17:59:17Z",
-            "open_issues": 43,
+            "last_commit": "2027-01-01T15:59:34Z",
+            "open_issues": 34,
             "owner": "pi-hole",
             "repo": "pi-hole",
-            "stars": 62324,
+            "stars": 63227,
             "topics": [
               "ad-blocker",
               "blocker",
@@ -1636,20 +1635,20 @@
         {
           "node_type": "item",
           "title": "AdGuard Home",
-          "description": "Network-wide DNS resolver with encryption for blocking ads & tracking. 39010 🟢 1h",
+          "description": "Network-wide DNS resolver with encryption for blocking ads & tracking. 39709 🟢 2d",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "Network-wide ads & trackers blocking DNS server",
             "homepage": "https://adguard.com/adguard-home/overview.html",
             "id": 62712899,
-            "language": "TypeScript",
+            "language": "Go",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T13:16:15Z",
-            "open_issues": 1265,
+            "last_commit": "2026-12-30T11:07:03Z",
+            "open_issues": 1251,
             "owner": "AdguardTeam",
             "repo": "AdGuardHome",
-            "stars": 39014,
+            "stars": 39719,
             "topics": [
               "adblock",
               "adguard",
@@ -1674,7 +1673,7 @@
         {
           "node_type": "item",
           "title": "Postal",
-          "description": "A fully featured mail server with web UI. 16995 🟢 7h",
+          "description": "A fully featured mail server with web UI. 17054 🟢 16h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1683,11 +1682,11 @@
             "id": 88740103,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-12-02T07:14:21Z",
-            "open_issues": 101,
+            "last_commit": "2026-12-31T22:21:33Z",
+            "open_issues": 119,
             "owner": "postalserver",
             "repo": "postal",
-            "stars": 16997,
+            "stars": 17054,
             "topics": [
               "mail",
               "mail-server",
@@ -1701,7 +1700,7 @@
         {
           "node_type": "item",
           "title": "Mail-in-a-Box",
-          "description": "Another mail server suite based on Postfix, Dovecot, Z-Push, Roundcube, Nextcloud, Apache SpamAssassin, Postgrey, Nginx. 15487 🟢 23d",
+          "description": "Another mail server suite based on Postfix, Dovecot, Z-Push, Roundcube, Nextcloud, Apache SpamAssassin, Postgrey, Nginx. 15497 🟢 6d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1710,11 +1709,11 @@
             "id": 12271469,
             "language": "Python",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-08T17:56:05Z",
-            "open_issues": 616,
+            "last_commit": "2026-12-25T15:05:26Z",
+            "open_issues": 619,
             "owner": "mail-in-a-box",
             "repo": "mailinabox",
-            "stars": 15487,
+            "stars": 15497,
             "topics": [
               "email",
               "mail",
@@ -1727,7 +1726,7 @@
         {
           "node_type": "item",
           "title": "Mailcow",
-          "description": "Dockerized mail server suite based on Postfix, Dovecot, Nginx, PHP, MariaDB, Rspamd and more. 13906 🟢 1d",
+          "description": "Dockerized mail server suite based on Postfix, Dovecot, Nginx, PHP, MariaDB, Rspamd and more. 14019 🟢 2h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1736,11 +1735,11 @@
             "id": 76064827,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T00:25:00Z",
-            "open_issues": 500,
+            "last_commit": "2027-01-01T12:28:56Z",
+            "open_issues": 476,
             "owner": "mailcow",
             "repo": "mailcow-dockerized",
-            "stars": 13906,
+            "stars": 14019,
             "topics": [
               "acme",
               "clamav",
@@ -1766,7 +1765,7 @@
         {
           "node_type": "item",
           "title": "Mailu",
-          "description": "Dockerized, secured mail suite which is easy to install and maintain. 7649 🟢 2d",
+          "description": "Dockerized, secured mail suite which is easy to install and maintain. 7715 🟢 13h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1775,11 +1774,11 @@
             "id": 49386559,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T17:26:54Z",
-            "open_issues": 66,
+            "last_commit": "2027-01-02T01:01:43Z",
+            "open_issues": 79,
             "owner": "Mailu",
             "repo": "Mailu",
-            "stars": 7649,
+            "stars": 7716,
             "topics": [
               "2fa",
               "dkim",
@@ -1803,7 +1802,7 @@
         {
           "node_type": "item",
           "title": "Roundcube",
-          "description": "Browser-based IMAP client with an application-like user interface. 7313 🟢 29m",
+          "description": "Browser-based IMAP client with an application-like user interface. 7358 🟢 2d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1812,11 +1811,11 @@
             "id": 4224042,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T14:10:47Z",
-            "open_issues": 521,
+            "last_commit": "2027-01-01T17:38:11Z",
+            "open_issues": 539,
             "owner": "roundcube",
             "repo": "roundcubemail",
-            "stars": 7314,
+            "stars": 7358,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -1824,7 +1823,7 @@
         {
           "node_type": "item",
           "title": "Maddy",
-          "description": "A composable all-in-one mail server written in Golang. 6147 🟢 10d",
+          "description": "A composable all-in-one mail server written in Golang. 6154 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1833,11 +1832,11 @@
             "id": 73098043,
             "language": "Go",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-21T17:51:32Z",
-            "open_issues": 97,
+            "last_commit": "2026-12-30T22:16:55Z",
+            "open_issues": 135,
             "owner": "foxcpp",
             "repo": "maddy",
-            "stars": 6147,
+            "stars": 6154,
             "topics": [
               "dkim",
               "dmarc",
@@ -1853,7 +1852,7 @@
         {
           "node_type": "item",
           "title": "iRedMail",
-          "description": "Mail server suite with vast of options. 1860 🟢 5d",
+          "description": "Mail server suite with vast of options. 1867 🟢 23h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1862,11 +1861,11 @@
             "id": 226752077,
             "language": "Shell",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T02:28:24Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-31T14:43:07Z",
+            "open_issues": 6,
             "owner": "iredmail",
             "repo": "iRedMail",
-            "stars": 1860,
+            "stars": 1867,
             "topics": [
               "centos",
               "debian",
@@ -1891,20 +1890,20 @@
         {
           "node_type": "item",
           "title": "Rocket Chat",
-          "description": "WebChat platform. 46584 🟢 8m",
+          "description": "WebChat platform. 46958 🟢 17h",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government.",
-            "homepage": "https://rocket.chat/",
+            "description": "Open-source, secure collaboration for defense and government.",
+            "homepage": "https://rocketchat.com",
             "id": 35866694,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T16:08:10Z",
-            "open_issues": 4522,
+            "last_commit": "2027-01-01T18:47:38Z",
+            "open_issues": 4911,
             "owner": "RocketChat",
             "repo": "Rocket.Chat",
-            "stars": 46588,
+            "stars": 46966,
             "topics": [
               "chat",
               "collaboration",
@@ -1924,7 +1923,7 @@
         {
           "node_type": "item",
           "title": "Mattermost",
-          "description": "Private cloud, Slack-alternative. 39779 🟢 3m",
+          "description": "Private cloud, Slack-alternative. 40001 🟢 2h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1933,11 +1932,11 @@
             "id": 37448451,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T16:09:14Z",
-            "open_issues": 1172,
+            "last_commit": "2027-01-01T23:11:07Z",
+            "open_issues": 1220,
             "owner": "mattermost",
             "repo": "mattermost",
-            "stars": 39780,
+            "stars": 40001,
             "topics": [
               "collaboration",
               "golang",
@@ -1953,7 +1952,7 @@
         {
           "node_type": "item",
           "title": "Zulip",
-          "description": "Team chat which combined the immediacy of real-time chat with an email threading model. 26372 🟢 3h",
+          "description": "Team chat which combined the immediacy of real-time chat with an email threading model. 26589 🟢 9h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1962,11 +1961,11 @@
             "id": 43160685,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:07:10Z",
-            "open_issues": 2063,
+            "last_commit": "2027-01-01T05:25:45Z",
+            "open_issues": 2105,
             "owner": "zulip",
             "repo": "zulip",
-            "stars": 26373,
+            "stars": 26592,
             "topics": [
               "apache",
               "chat",
@@ -1987,7 +1986,7 @@
         {
           "node_type": "item",
           "title": "Mumble",
-          "description": "Low-latency, high quality voice chat for gaming. 8456 🟢 1h",
+          "description": "Low-latency, high quality voice chat for gaming. 8506 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1996,11 +1995,11 @@
             "id": 1413319,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T12:51:41Z",
-            "open_issues": 483,
+            "last_commit": "2026-12-30T17:05:14Z",
+            "open_issues": 491,
             "owner": "mumble-voip",
             "repo": "mumble",
-            "stars": 8456,
+            "stars": 8508,
             "topics": [
               "audio",
               "client",
@@ -2029,7 +2028,7 @@
         {
           "node_type": "item",
           "title": "Jitsi",
-          "description": "Multi-platform open-source video conferencing. 30342 🟢 53m",
+          "description": "Multi-platform open-source video conferencing. 30528 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2038,11 +2037,11 @@
             "id": 15225670,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T15:55:22Z",
-            "open_issues": 237,
+            "last_commit": "2026-12-31T03:57:57Z",
+            "open_issues": 413,
             "owner": "jitsi",
             "repo": "jitsi-meet",
-            "stars": 30341,
+            "stars": 30531,
             "topics": [
               "debian",
               "deep-video",
@@ -2061,7 +2060,7 @@
         {
           "node_type": "item",
           "title": "Nextcloud Talk",
-          "description": "Chat or video calls via web or mobile apps, including screen sharing and webinar functionality. 2236 🟢 23m",
+          "description": "Chat or video calls via web or mobile apps, including screen sharing and webinar functionality. 2249 🟢 3h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2070,11 +2069,11 @@
             "id": 67111446,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T15:21:10Z",
-            "open_issues": 910,
+            "last_commit": "2027-01-02T00:19:27Z",
+            "open_issues": 913,
             "owner": "nextcloud",
             "repo": "spreed",
-            "stars": 2236,
+            "stars": 2249,
             "topics": [
               "call",
               "hacktoberfest",
@@ -2097,7 +2096,7 @@
         {
           "node_type": "item",
           "title": "Hugo",
-          "description": "Static site generators with amazing speed. 90619 🟢 3h",
+          "description": "Static site generators with amazing speed. 91120 🟢 1h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2106,11 +2105,11 @@
             "id": 11180687,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:26:15Z",
-            "open_issues": 223,
+            "last_commit": "2027-01-01T14:41:11Z",
+            "open_issues": 274,
             "owner": "gohugoio",
             "repo": "hugo",
-            "stars": 90620,
+            "stars": 91117,
             "topics": [
               "blog-engine",
               "cms",
@@ -2126,7 +2125,7 @@
         {
           "node_type": "item",
           "title": "Ghost",
-          "description": "Headless Node.js CMS for professional publishing. 55970 🟢 0m",
+          "description": "Headless Node.js CMS for professional publishing. 56124 🟢 7h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2135,11 +2134,11 @@
             "id": 9852918,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T16:02:08Z",
-            "open_issues": 299,
+            "last_commit": "2027-01-02T00:36:37Z",
+            "open_issues": 423,
             "owner": "TryGhost",
             "repo": "Ghost",
-            "stars": 55970,
+            "stars": 56125,
             "topics": [
               "blogging",
               "cms",
@@ -2156,7 +2155,7 @@
         {
           "node_type": "item",
           "title": "Gatsby",
-          "description": "React-based framework with performance, scalability, and security built in. 55919 🟢 1d",
+          "description": "React-based framework with performance, scalability, and security built in. 55881 🟢 29m",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2165,11 +2164,11 @@
             "id": 36040894,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T17:53:16Z",
-            "open_issues": 461,
+            "last_commit": "2027-01-01T21:29:08Z",
+            "open_issues": 468,
             "owner": "gatsbyjs",
             "repo": "gatsby",
-            "stars": 55919,
+            "stars": 55880,
             "topics": [
               "blog",
               "compiler",
@@ -2185,7 +2184,7 @@
         {
           "node_type": "item",
           "title": "Jekyll",
-          "description": "Static websites and blogs. 51808 🟠 1mo",
+          "description": "Static websites and blogs. 51853 🟠 2mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2195,10 +2194,10 @@
             "language": "Ruby",
             "license": "MIT",
             "last_commit": "2026-10-13T18:44:40Z",
-            "open_issues": 291,
+            "open_issues": 334,
             "owner": "jekyll",
             "repo": "jekyll",
-            "stars": 51809,
+            "stars": 51854,
             "topics": [
               "blog-engine",
               "jekyll",
@@ -2213,7 +2212,7 @@
         {
           "node_type": "item",
           "title": "Eleventy",
-          "description": "A simpler site generator. Transforms a directory of templates (of varying types) into HTML. 20067 🟢 1d",
+          "description": "A simpler site generator. Transforms a directory of templates (of varying types) into HTML. 20115 🟢 2h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2222,11 +2221,11 @@
             "id": 112150776,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T22:44:26Z",
-            "open_issues": 16,
+            "last_commit": "2027-01-01T12:15:35Z",
+            "open_issues": 21,
             "owner": "11ty",
             "repo": "buildawesome",
-            "stars": 20067,
+            "stars": 20112,
             "topics": [
               "blog-engine",
               "documentation-tool",
@@ -2247,7 +2246,7 @@
         {
           "node_type": "item",
           "title": "Remark42",
-          "description": "Self-hosted, lightweight, and simple commenting system, which doesn’t spy on users 5657 🟢 5h",
+          "description": "Self-hosted, lightweight, and simple commenting system, which doesn’t spy on users 5671 🟢 49m",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2256,11 +2255,11 @@
             "id": 114829503,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-02T09:03:49Z",
-            "open_issues": 20,
+            "last_commit": "2027-01-01T17:49:39Z",
+            "open_issues": 2,
             "owner": "umputun",
             "repo": "remark42",
-            "stars": 5657,
+            "stars": 5671,
             "topics": [
               "comment-system",
               "commenting",
@@ -2276,7 +2275,7 @@
         {
           "node_type": "item",
           "title": "Isso",
-          "description": "Lightweight commenting server. It aims to be a drop-in replacement for Disqus. 5315 🟢 2d",
+          "description": "Lightweight commenting server. It aims to be a drop-in replacement for Disqus. 5314 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2285,11 +2284,11 @@
             "id": 6268419,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T23:20:52Z",
+            "last_commit": "2026-12-30T14:55:03Z",
             "open_issues": 64,
             "owner": "isso-comments",
             "repo": "isso",
-            "stars": 5315,
+            "stars": 5314,
             "topics": [
               "commenting",
               "disqus",
@@ -2303,7 +2302,7 @@
         {
           "node_type": "item",
           "title": "Staticman",
-          "description": "Commenting server for static sites which stores all user generated content into your own repository. 2450 🔴 2y",
+          "description": "Commenting server for static sites which stores all user generated content into your own repository. 2448 🔴 2y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2316,7 +2315,7 @@
             "open_issues": 133,
             "owner": "eduardoboucas",
             "repo": "staticman",
-            "stars": 2450,
+            "stars": 2448,
             "topics": [
               "hugo",
               "jekyll",
@@ -2336,7 +2335,7 @@
         {
           "node_type": "item",
           "title": "Matomo",
-          "description": "Open analytics platform. 22084 🟢 1h",
+          "description": "Open analytics platform. 22143 🟢 9h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2345,11 +2344,11 @@
             "id": 1548202,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T12:56:07Z",
-            "open_issues": 2382,
+            "last_commit": "2027-01-01T04:57:12Z",
+            "open_issues": 2416,
             "owner": "matomo-org",
             "repo": "matomo",
-            "stars": 22084,
+            "stars": 22145,
             "topics": [
               "analytics",
               "growth",
@@ -2373,7 +2372,7 @@
         {
           "node_type": "item",
           "title": "GoAccess",
-          "description": "Real-time web log analyzer and interactive viewer that runs in a terminal or through browser. 21173 🟢 1d",
+          "description": "Real-time web log analyzer and interactive viewer that runs in a terminal or through browser. 21250 🟢 12h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2382,11 +2381,11 @@
             "id": 11397939,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:36:28Z",
-            "open_issues": 448,
+            "last_commit": "2027-01-01T15:26:33Z",
+            "open_issues": 443,
             "owner": "allinurl",
             "repo": "goaccess",
-            "stars": 21173,
+            "stars": 21250,
             "topics": [
               "analytics",
               "apache",
@@ -2415,7 +2414,7 @@
         {
           "node_type": "item",
           "title": "Fathom Lite",
-          "description": "Simple, privacy-focused website analytics. 8037 🟠 8mo",
+          "description": "Simple, privacy-focused website analytics. 8036 🟠 9mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2428,7 +2427,7 @@
             "open_issues": 5,
             "owner": "usefathom",
             "repo": "fathom",
-            "stars": 8037,
+            "stars": 8036,
             "topics": [
               "analytics",
               "fathom",
@@ -2445,7 +2444,7 @@
         {
           "node_type": "item",
           "title": "GoatCounter",
-          "description": "Easy analytics without tracking. 6211 🟠 2mo",
+          "description": "Easy analytics without tracking. 6301 🟠 3mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2458,7 +2457,7 @@
             "open_issues": 63,
             "owner": "arp242",
             "repo": "goatcounter",
-            "stars": 6212,
+            "stars": 6301,
             "topics": [
               "analytics",
               "go",
@@ -2470,7 +2469,7 @@
         {
           "node_type": "item",
           "title": "Ackee",
-          "description": "Self-hosted, Node.js based analytics tool for those who care about privacy. 4739 🟢 3h",
+          "description": "Self-hosted, Node.js based analytics tool for those who care about privacy. 4740 🟢 1h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2479,11 +2478,11 @@
             "id": 18831920,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T10:45:55Z",
-            "open_issues": 22,
+            "last_commit": "2027-01-01T13:25:54Z",
+            "open_issues": 23,
             "owner": "electerious",
             "repo": "Ackee",
-            "stars": 4739,
+            "stars": 4740,
             "topics": [
               "analytics",
               "google-analytics",
@@ -2496,7 +2495,7 @@
         {
           "node_type": "item",
           "title": "Shynet",
-          "description": "Privacy-friendly, detailed web analytics that works without cookies or JS. 3156 🟠 8mo",
+          "description": "Privacy-friendly, detailed web analytics that works without cookies or JS. 3156 🟠 9mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2536,7 +2535,7 @@
         {
           "node_type": "item",
           "title": "SearXNG",
-          "description": "Metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled. 40097 🟢 22h",
+          "description": "Metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled. 41038 🟢 1h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2545,11 +2544,11 @@
             "id": 357241735,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T16:32:16Z",
-            "open_issues": 213,
+            "last_commit": "2027-01-01T17:19:55Z",
+            "open_issues": 199,
             "owner": "searxng",
             "repo": "searxng",
-            "stars": 40099,
+            "stars": 41057,
             "topics": [
               "bing",
               "brave",
@@ -2573,7 +2572,7 @@
         {
           "node_type": "item",
           "title": "Whoogle",
-          "description": "Search results without ads, JavaScript, AMP links, cookies, or IP address tracking. 11552 🟠 3mo",
+          "description": "Search results without ads, JavaScript, AMP links, cookies, or IP address tracking. 11535 🟠 4mo",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -2586,7 +2585,7 @@
             "open_issues": 1,
             "owner": "benbusby",
             "repo": "whoogle-search",
-            "stars": 11552,
+            "stars": 11534,
             "topics": [
               "adblock",
               "docker",
@@ -2612,7 +2611,7 @@
         {
           "node_type": "item",
           "title": "Restic",
-          "description": "Encrypted, deduplicated & simple backups with an easy-to-use CLI. 37623 🟢 17h",
+          "description": "Encrypted, deduplicated & simple backups with an easy-to-use CLI. 38470 🟢 21h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2621,11 +2620,11 @@
             "id": 19205896,
             "language": "Go",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-01T21:30:27Z",
-            "open_issues": 646,
+            "last_commit": "2027-01-01T18:02:48Z",
+            "open_issues": 710,
             "owner": "restic",
             "repo": "restic",
-            "stars": 37628,
+            "stars": 38482,
             "topics": [
               "backup",
               "dedupe",
@@ -2640,7 +2639,7 @@
         {
           "node_type": "item",
           "title": "Borg",
-          "description": "Deduplicating archiver with compression and authenticated encryption. 13978 🟢 31m",
+          "description": "Deduplicating archiver with compression and authenticated encryption. 14213 🟢 6h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2649,11 +2648,11 @@
             "id": 35517126,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T14:08:32Z",
-            "open_issues": 190,
+            "last_commit": "2027-01-01T15:56:44Z",
+            "open_issues": 212,
             "owner": "borgbackup",
             "repo": "borg",
-            "stars": 13979,
+            "stars": 14219,
             "topics": [
               "backup",
               "borgbackup",
@@ -2669,7 +2668,7 @@
         {
           "node_type": "item",
           "title": "ElkarBackup",
-          "description": "Backup solution based on RSync/RSnapshot. 420 🟠 1mo",
+          "description": "Backup solution based on RSync/RSnapshot. 419 🟢 18d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2678,11 +2677,11 @@
             "id": 8911480,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-21T22:20:18Z",
-            "open_issues": 57,
+            "last_commit": "2026-12-14T11:34:19Z",
+            "open_issues": 55,
             "owner": "elkarbackup",
             "repo": "elkarbackup",
-            "stars": 420,
+            "stars": 419,
             "topics": [
               "backup",
               "elkarbackup",
@@ -2706,7 +2705,7 @@
         {
           "node_type": "item",
           "title": "ArchiveBox",
-          "description": "Web archive. Preserve and organize content from websites in a variety of formats. 29144 🟢 5h",
+          "description": "Web archive. Preserve and organize content from websites in a variety of formats. 29310 🟢 5h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2715,11 +2714,11 @@
             "id": 90356372,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T09:08:22Z",
-            "open_issues": 153,
+            "last_commit": "2027-01-02T01:13:58Z",
+            "open_issues": 155,
             "owner": "ArchiveBox",
             "repo": "ArchiveBox",
-            "stars": 29144,
+            "stars": 29315,
             "topics": [
               "archivebox",
               "backups",
@@ -2761,7 +2760,7 @@
             "open_issues": 42,
             "owner": "archivy",
             "repo": "archivy",
-            "stars": 3286,
+            "stars": 3285,
             "topics": [
               "cli",
               "digital-brain",
@@ -2785,7 +2784,7 @@
         {
           "node_type": "item",
           "title": "FilePizza",
-          "description": "Peer-to-peer file transfers with only browser. 10300 🟢 4h",
+          "description": "Peer-to-peer file transfers with only browser. 10335 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2794,11 +2793,11 @@
             "id": 31341340,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T09:55:37Z",
-            "open_issues": 10,
+            "last_commit": "2027-01-01T21:47:51Z",
+            "open_issues": 5,
             "owner": "kern",
             "repo": "filepizza",
-            "stars": 10300,
+            "stars": 10335,
             "topics": [
               "react",
               "webrtc"
@@ -2809,7 +2808,7 @@
         {
           "node_type": "item",
           "title": "Enclosed",
-          "description": "Minimalistic web app designed for sending private and secure notes. 2124 🟢 17h",
+          "description": "Minimalistic web app designed for sending private and secure notes. 2150 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2818,11 +2817,11 @@
             "id": 846300007,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T16:10:56Z",
-            "open_issues": 56,
+            "last_commit": "2026-12-31T07:56:20Z",
+            "open_issues": 65,
             "owner": "CorentinTh",
             "repo": "enclosed",
-            "stars": 2124,
+            "stars": 2150,
             "topics": [
               "end-to-end-encryption",
               "minimalist",
@@ -2838,7 +2837,7 @@
         {
           "node_type": "item",
           "title": "Linx",
-          "description": "Simple file/code/media sharing website. 1586 🔴 1y",
+          "description": "Simple file/code/media sharing website. 1590 🔴 1y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2848,10 +2847,10 @@
             "language": "Go",
             "license": "GPL-3.0",
             "last_commit": "2025-04-26T21:39:02Z",
-            "open_issues": 33,
+            "open_issues": 34,
             "owner": "andreimarcu",
             "repo": "linx-server",
-            "stars": 1586,
+            "stars": 1590,
             "topics": [
               "file-sharing",
               "file-upload",
@@ -2868,7 +2867,7 @@
         {
           "node_type": "item",
           "title": "XBackBone",
-          "description": "PHP file manager that support the instant sharing tools like ShareX, uPic, etc 1172 🟠 1mo",
+          "description": "PHP file manager that support the instant sharing tools like ShareX, uPic, etc 1177 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2877,11 +2876,11 @@
             "id": 131406827,
             "language": "PHP",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-19T07:43:57Z",
-            "open_issues": 99,
+            "last_commit": "2027-01-01T17:23:17Z",
+            "open_issues": 30,
             "owner": "sergix44",
             "repo": "xbackbone",
-            "stars": 1172,
+            "stars": 1177,
             "topics": [
               "backend",
               "file-server",
@@ -2904,7 +2903,7 @@
         {
           "node_type": "item",
           "title": "Lufi",
-          "description": "Convenient file sharing with E2E encryption. 361 🟢 3d",
+          "description": "Convenient file sharing with E2E encryption. 363 🟢 18d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2913,11 +2912,11 @@
             "id": 42956089,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T06:52:45Z",
+            "last_commit": "2026-12-14T10:54:15Z",
             "open_issues": 0,
             "owner": "ldidry",
             "repo": "lufi",
-            "stars": 361,
+            "stars": 363,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -2931,7 +2930,7 @@
         {
           "node_type": "item",
           "title": "Outline",
-          "description": "Fastest wiki and knowledge base for growing teams with markdown support and clean UI. 41447 🟢 19m",
+          "description": "Fastest wiki and knowledge base for growing teams with markdown support and clean UI. 41743 🟢 10h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2940,11 +2939,11 @@
             "id": 59435364,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T14:42:38Z",
-            "open_issues": 50,
+            "last_commit": "2027-01-02T01:05:36Z",
+            "open_issues": 84,
             "owner": "outline",
             "repo": "outline",
-            "stars": 41449,
+            "stars": 41744,
             "topics": [
               "docker",
               "javascript",
@@ -2960,7 +2959,7 @@
         {
           "node_type": "item",
           "title": "Wiki.js",
-          "description": "Lightweight and extensible wiki made with Node.js. 29434 🟢 10h",
+          "description": "Lightweight and extensible wiki made with Node.js. 29580 🟢 15h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2969,11 +2968,11 @@
             "id": 65848095,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T03:56:09Z",
+            "last_commit": "2027-01-02T00:59:38Z",
             "open_issues": 2,
             "owner": "requarks",
             "repo": "wiki",
-            "stars": 29435,
+            "stars": 29583,
             "topics": [
               "cross-platform",
               "documentation",
@@ -2989,7 +2988,7 @@
         {
           "node_type": "item",
           "title": "Bookstack",
-          "description": "Platform to create documentation/wiki content built with PHP & Laravel. 19167 🟢 4h",
+          "description": "Platform to create documentation/wiki content built with PHP & Laravel. 19197 🟢 10h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2998,11 +2997,11 @@
             "id": 41589337,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-12-02T15:04:48Z",
+            "last_commit": "2027-01-01T04:31:06Z",
             "open_issues": 3,
             "owner": "BookStackApp",
             "repo": "BookStack",
-            "stars": 19166,
+            "stars": 19198,
             "topics": [
               "bookstack",
               "documentation",
@@ -3017,7 +3016,7 @@
         {
           "node_type": "item",
           "title": "MediaWiki",
-          "description": "Collaboration and documentation platform with enormous capabilities. 5246 🟢 3m",
+          "description": "Collaboration and documentation platform with enormous capabilities. 5278 🟢 1h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3026,11 +3025,11 @@
             "id": 6495081,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T15:23:39Z",
+            "last_commit": "2027-01-02T01:14:08Z",
             "open_issues": 0,
             "owner": "wikimedia",
             "repo": "mediawiki",
-            "stars": 5246,
+            "stars": 5279,
             "topics": [
               "mediawiki",
               "php",
@@ -3043,7 +3042,7 @@
         {
           "node_type": "item",
           "title": "Dokuwiki",
-          "description": "Simple wiki that doesn't require a database. 4754 🟢 2d",
+          "description": "Simple wiki that doesn't require a database. 4779 🟢 4d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3052,11 +3051,11 @@
             "id": 456930,
             "language": "PHP",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T15:07:21Z",
-            "open_issues": 471,
+            "last_commit": "2026-12-28T11:38:33Z",
+            "open_issues": 487,
             "owner": "dokuwiki",
             "repo": "dokuwiki",
-            "stars": 4754,
+            "stars": 4779,
             "topics": [
               "dokuwiki",
               "php",
@@ -3069,7 +3068,7 @@
         {
           "node_type": "item",
           "title": "Hypothes.is",
-          "description": "Web annotating system with search, storing, collaboration, sharing and integrations. 3191 🟢 1d",
+          "description": "Web annotating system with search, storing, collaboration, sharing and integrations. 3197 🟢 14d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3078,11 +3077,11 @@
             "id": 3910945,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-01T00:35:28Z",
+            "last_commit": "2026-12-17T16:49:05Z",
             "open_issues": 228,
             "owner": "hypothesis",
             "repo": "h",
-            "stars": 3191,
+            "stars": 3197,
             "topics": [
               "annotation",
               "hypothesis",
@@ -3100,7 +3099,7 @@
         {
           "node_type": "item",
           "title": "Bitwarden",
-          "description": "Easiest and safest password manager to store, share, and sync sensitive data. 20770 🟢 8m",
+          "description": "Easiest and safest password manager to store, share, and sync sensitive data. 20942 🟢 16h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3109,11 +3108,11 @@
             "id": 46755185,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T15:55:55Z",
-            "open_issues": 322,
+            "last_commit": "2027-01-01T19:05:26Z",
+            "open_issues": 376,
             "owner": "bitwarden",
             "repo": "server",
-            "stars": 20770,
+            "stars": 20944,
             "topics": [
               "api",
               "aspnet",
@@ -3133,7 +3132,7 @@
         {
           "node_type": "item",
           "title": "LessPass",
-          "description": "Stateless password manager. 6094 🟢 7d",
+          "description": "Stateless password manager. 6104 🟠 1mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3143,10 +3142,10 @@
             "language": "TypeScript",
             "license": "GPL-3.0",
             "last_commit": "2026-11-24T21:35:24Z",
-            "open_issues": 36,
+            "open_issues": 37,
             "owner": "lesspass",
             "repo": "lesspass",
-            "stars": 6094,
+            "stars": 6104,
             "topics": [
               "anonymous",
               "lesspass",
@@ -3168,7 +3167,7 @@
         {
           "node_type": "item",
           "title": "Wallabag",
-          "description": "Self hostable application for saving web pages. 13079 🟢 7h",
+          "description": "Self hostable application for saving web pages. 13126 🟢 4d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3177,11 +3176,11 @@
             "id": 9193949,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-12-02T06:44:54Z",
-            "open_issues": 732,
+            "last_commit": "2027-01-02T00:04:50Z",
+            "open_issues": 783,
             "owner": "wallabag",
             "repo": "wallabag",
-            "stars": 13079,
+            "stars": 13126,
             "topics": [
               "hacktoberfest",
               "php",
@@ -3197,7 +3196,7 @@
         {
           "node_type": "item",
           "title": "Shiori",
-          "description": "Simple bookmarks manager written intended as a simple clone of Pocket. 11886 🟠 1mo",
+          "description": "Simple bookmarks manager written intended as a simple clone of Pocket. 11904 🟢 10d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3206,11 +3205,11 @@
             "id": 118617559,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-10-26T17:20:27Z",
-            "open_issues": 118,
+            "last_commit": "2027-01-01T14:52:06Z",
+            "open_issues": 121,
             "owner": "go-shiori",
             "repo": "shiori",
-            "stars": 11886,
+            "stars": 11904,
             "topics": [
               "bookmark-manager",
               "command-line",
@@ -3225,7 +3224,7 @@
         {
           "node_type": "item",
           "title": "Shaark",
-          "description": "Knowledge storage for web links, notes, pictures and passwords with clean web UI. 591 🟢 2h",
+          "description": "Knowledge storage for web links, notes, pictures and passwords with clean web UI. 592 🟢 30d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3238,7 +3237,7 @@
             "open_issues": 25,
             "owner": "MarceauKa",
             "repo": "shaark",
-            "stars": 591,
+            "stars": 592,
             "topics": [
               "albums",
               "bookmarks-manager",
@@ -3264,7 +3263,7 @@
         {
           "node_type": "item",
           "title": "FreshRSS",
-          "description": "Rss aggregator with responsive UI. 16721 🟢 6h",
+          "description": "Rss aggregator with responsive UI. 16929 🟢 2h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3273,11 +3272,11 @@
             "id": 6322699,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T16:04:19Z",
-            "open_issues": 699,
+            "last_commit": "2027-01-02T01:13:07Z",
+            "open_issues": 726,
             "owner": "FreshRSS",
             "repo": "FreshRSS",
-            "stars": 16721,
+            "stars": 16935,
             "topics": [
               "feed",
               "freshrss",
@@ -3295,7 +3294,7 @@
         {
           "node_type": "item",
           "title": "Miniflux",
-          "description": "Minimalist and opinionated feed reader. 9997 🟢 9h",
+          "description": "Minimalist and opinionated feed reader. 10103 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3304,11 +3303,11 @@
             "id": 111364256,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T04:58:19Z",
-            "open_issues": 288,
+            "last_commit": "2027-01-01T22:32:58Z",
+            "open_issues": 297,
             "owner": "miniflux",
             "repo": "v2",
-            "stars": 9997,
+            "stars": 10103,
             "topics": [
               "atom",
               "feed",
@@ -3327,7 +3326,7 @@
         {
           "node_type": "item",
           "title": "Selfoss",
-          "description": "Multipurpose rss reader, live stream, mashup, aggregation web application. 2480 🟢 3d",
+          "description": "Multipurpose rss reader, live stream, mashup, aggregation web application. 2484 🟢 21h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3336,11 +3335,11 @@
             "id": 2500559,
             "language": "HTML",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T22:44:05Z",
-            "open_issues": 189,
+            "last_commit": "2027-01-01T18:52:27Z",
+            "open_issues": 184,
             "owner": "fossar",
             "repo": "selfoss",
-            "stars": 2480,
+            "stars": 2484,
             "topics": [
               "aggregator",
               "hacktoberfest",
@@ -3358,7 +3357,7 @@
         {
           "node_type": "item",
           "title": "Tiny Tiny RSS",
-          "description": "Web-based news feed reader and aggregator. 895 🟢 1d",
+          "description": "Web-based news feed reader and aggregator. 921 🟢 1h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3367,11 +3366,11 @@
             "id": 1069280674,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T07:42:09Z",
-            "open_issues": 43,
+            "last_commit": "2027-01-02T00:51:44Z",
+            "open_issues": 36,
             "owner": "tt-rss",
             "repo": "tt-rss",
-            "stars": 895,
+            "stars": 921,
             "topics": [
               "rss",
               "rss-aggregator",
@@ -3391,7 +3390,7 @@
         {
           "node_type": "item",
           "title": "Gitea",
-          "description": "Lightweight and powerful git server made with Go, so you can deploy it even on Raspberry Pi. 59422 🟢 13h",
+          "description": "Lightweight and powerful git server made with Go, so you can deploy it even on Raspberry Pi. 59976 🟢 13h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3400,11 +3399,11 @@
             "id": 72495579,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-02T00:43:05Z",
-            "open_issues": 2198,
+            "last_commit": "2027-01-02T00:28:21Z",
+            "open_issues": 2195,
             "owner": "go-gitea",
             "repo": "gitea",
-            "stars": 59425,
+            "stars": 59982,
             "topics": [
               "bitbucket",
               "cicd",
@@ -3433,7 +3432,7 @@
         {
           "node_type": "item",
           "title": "GitLab CE",
-          "description": "Turn-key git hosting solution. 24576 🟠 1mo",
+          "description": "Turn-key git hosting solution. 24538 🟠 2mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3443,10 +3442,10 @@
             "language": "Ruby",
             "license": "NOASSERTION",
             "last_commit": "2026-10-23T09:09:41Z",
-            "open_issues": 36,
+            "open_issues": 43,
             "owner": "gitlabhq",
             "repo": "gitlabhq",
-            "stars": 24575,
+            "stars": 24538,
             "topics": [
               "gitlab",
               "rails",
@@ -3458,7 +3457,7 @@
         {
           "node_type": "item",
           "title": "Gitolight",
-          "description": "Git hosting on a server, with very fine-grained access control and many powerful features. 8599 🟠 2mo",
+          "description": "Git hosting on a server, with very fine-grained access control and many powerful features. 8600 🟢 10d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3467,11 +3466,11 @@
             "id": 286061,
             "language": "Perl",
             "license": "GPL-2.0",
-            "last_commit": "2026-09-29T13:27:17Z",
+            "last_commit": "2026-12-22T09:35:37Z",
             "open_issues": 6,
             "owner": "sitaramc",
             "repo": "gitolite",
-            "stars": 8599,
+            "stars": 8600,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -3479,7 +3478,7 @@
         {
           "node_type": "item",
           "title": "Pagure",
-          "description": "Lightweight, powerful, and flexible git-centered forge with decentralization features. 228 🟠 3mo",
+          "description": "Lightweight, powerful, and flexible git-centered forge with decentralization features. 229 🟢 10d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3488,11 +3487,11 @@
             "id": 17753500,
             "language": "Python",
             "license": "GPL-2.0",
-            "last_commit": "2026-08-12T07:46:09Z",
+            "last_commit": "2026-12-22T13:42:46Z",
             "open_issues": 1,
             "owner": "Pagure",
             "repo": "pagure",
-            "stars": 228,
+            "stars": 229,
             "topics": [
               "git",
               "pagure",
@@ -3511,7 +3510,7 @@
         {
           "node_type": "item",
           "title": "Privatebin",
-          "description": "Minimalist, online pastebin where the server has zero knowledge of pasted data. 8783 🟢 2h",
+          "description": "Minimalist, online pastebin where the server has zero knowledge of pasted data. 8828 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3520,11 +3519,11 @@
             "id": 62937181,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T12:01:33Z",
-            "open_issues": 202,
+            "last_commit": "2026-12-31T09:54:19Z",
+            "open_issues": 212,
             "owner": "PrivateBin",
             "repo": "PrivateBin",
-            "stars": 8783,
+            "stars": 8827,
             "topics": [
               "crypto",
               "cryptography",
@@ -3545,7 +3544,7 @@
         {
           "node_type": "item",
           "title": "Opengist",
-          "description": "Git-powered pastebin. 3424 🟢 11d",
+          "description": "Git-powered pastebin. 3458 🟢 2d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3554,11 +3553,11 @@
             "id": 626121312,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-21T01:27:22Z",
-            "open_issues": 74,
+            "last_commit": "2026-12-29T17:58:11Z",
+            "open_issues": 55,
             "owner": "thomiceli",
             "repo": "opengist",
-            "stars": 3424,
+            "stars": 3460,
             "topics": [
               "docker",
               "gist",
@@ -3577,7 +3576,7 @@
         {
           "node_type": "item",
           "title": "0bin",
-          "description": "Client side encrypted pastebin that can run without a database. 1402 🔴 1y",
+          "description": "Client side encrypted pastebin that can run without a database. 1399 🔴 1y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3587,10 +3586,10 @@
             "language": "JavaScript",
             "license": "WTFPL",
             "last_commit": "2025-08-19T16:11:16Z",
-            "open_issues": 37,
+            "open_issues": 35,
             "owner": "Tygs",
             "repo": "0bin",
-            "stars": 1402,
+            "stars": 1399,
             "topics": [
               "encryption",
               "pastebin",
@@ -3609,7 +3608,7 @@
         {
           "node_type": "item",
           "title": "Wekan",
-          "description": "Collaborative Kanban board. 21183 🟢 10m",
+          "description": "Collaborative Kanban board. 21206 🟢 17h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3618,11 +3617,11 @@
             "id": 16089035,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T15:57:54Z",
+            "last_commit": "2027-01-01T23:17:57Z",
             "open_issues": 0,
             "owner": "wekan",
             "repo": "wekan",
-            "stars": 21183,
+            "stars": 21204,
             "topics": [
               "docker-image",
               "foss",
@@ -3640,7 +3639,7 @@
         {
           "node_type": "item",
           "title": "Planka",
-          "description": "Kanban board which looks and feels exactly like Trello. 12735 🟢 7d",
+          "description": "Kanban board which looks and feels exactly like Trello. 12775 🟢 2d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3649,11 +3648,11 @@
             "id": 205453332,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T14:47:59Z",
-            "open_issues": 377,
+            "last_commit": "2026-12-29T23:49:52Z",
+            "open_issues": 397,
             "owner": "plankanban",
             "repo": "planka",
-            "stars": 12735,
+            "stars": 12775,
             "topics": [
               "collaboration",
               "docker",
@@ -3669,7 +3668,7 @@
         {
           "node_type": "item",
           "title": "Phabricator",
-          "description": "A collection of web apps which contains bug tracker, kanban board, wiki, chat and everything you need to build software. 12290 🟢 12d",
+          "description": "A collection of web apps which contains bug tracker, kanban board, wiki, chat and everything you need to build software. 12280 🟠 1mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3682,7 +3681,7 @@
             "open_issues": 3,
             "owner": "phacility",
             "repo": "phabricator",
-            "stars": 12290,
+            "stars": 12280,
             "topics": [
               "git",
               "hg",
@@ -3696,7 +3695,7 @@
         {
           "node_type": "item",
           "title": "Kanboard",
-          "description": "Project management software that focuses on the Kanban methodology. 9994 🟢 2d",
+          "description": "Project management software that focuses on the Kanban methodology. 10031 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3705,11 +3704,11 @@
             "id": 16238673,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-30T01:42:07Z",
-            "open_issues": 145,
+            "last_commit": "2026-12-31T03:30:14Z",
+            "open_issues": 147,
             "owner": "kanboard",
             "repo": "kanboard",
-            "stars": 9994,
+            "stars": 10031,
             "topics": [
               "agile",
               "kanban",
@@ -3723,7 +3722,7 @@
         {
           "node_type": "item",
           "title": "Taiga",
-          "description": "Project management software with a kanban board, sprints, wiki and tickets. 2178 🔴 1y",
+          "description": "Project management software with a kanban board, sprints, wiki and tickets. 2186 🔴 1y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3733,10 +3732,10 @@
             "language": "Shell",
             "license": "MPL-2.0",
             "last_commit": "2025-10-13T18:08:48Z",
-            "open_issues": 63,
+            "open_issues": 64,
             "owner": "taigaio",
             "repo": "taiga-docker",
-            "stars": 2178,
+            "stars": 2186,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -3750,7 +3749,7 @@
         {
           "node_type": "item",
           "title": "Firefly III",
-          "description": "Financial manager to help you keep track of expenses, income, budgets and everything in between. 25392 🟢 9h",
+          "description": "Financial manager to help you keep track of expenses, income, budgets and everything in between. 25629 🟢 2h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3759,11 +3758,11 @@
             "id": 21298446,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T05:36:26Z",
-            "open_issues": 152,
+            "last_commit": "2027-01-01T20:16:35Z",
+            "open_issues": 166,
             "owner": "firefly-iii",
             "repo": "firefly-iii",
-            "stars": 25392,
+            "stars": 25634,
             "topics": [
               "accounting",
               "budget",
@@ -3790,7 +3789,7 @@
         {
           "node_type": "item",
           "title": "Sure",
-          "description": "A personal finance app. CE fork of Maybe Finance 18783 🟢 9m",
+          "description": "A personal finance app. CE fork of Maybe Finance 19856 🟢 1h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3799,11 +3798,11 @@
             "id": 1024661423,
             "language": "Ruby",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T15:38:07Z",
-            "open_issues": 1231,
+            "last_commit": "2027-01-02T00:45:55Z",
+            "open_issues": 1270,
             "owner": "we-promise",
             "repo": "sure",
-            "stars": 18796,
+            "stars": 19868,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -3820,11 +3819,11 @@
             "id": 266158455,
             "language": "Python",
             "license": "GPL-2.0",
-            "last_commit": "2026-08-23T20:17:45Z",
-            "open_issues": 251,
+            "last_commit": "2026-12-25T15:28:17Z",
+            "open_issues": 242,
             "owner": "beancount",
             "repo": "beancount",
-            "stars": 6227,
+            "stars": 6437,
             "topics": [
               "beancount"
             ]
@@ -3843,11 +3842,11 @@
             "id": 47411155,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T17:11:17Z",
-            "open_issues": 102,
+            "last_commit": "2026-12-30T14:32:02Z",
+            "open_issues": 100,
             "owner": "beancount",
             "repo": "fava",
-            "stars": 2624,
+            "stars": 2660,
             "topics": [
               "beancount",
               "ledger",
@@ -3859,7 +3858,7 @@
         {
           "node_type": "item",
           "title": "ezBookkeeping",
-          "description": "A lightweight personal finance app with a user-friendly interface and powerful bookkeeping features. 6192 🟢 1d",
+          "description": "A lightweight personal finance app with a user-friendly interface and powerful bookkeeping features. 6362 🟢 1d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3868,11 +3867,11 @@
             "id": 304836585,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T12:02:21Z",
-            "open_issues": 17,
+            "last_commit": "2027-01-01T15:24:35Z",
+            "open_issues": 15,
             "owner": "mayswind",
             "repo": "ezbookkeeping",
-            "stars": 6192,
+            "stars": 6363,
             "topics": [
               "accounting",
               "app",
@@ -3901,7 +3900,7 @@
         {
           "node_type": "item",
           "title": "Ledger",
-          "description": "Plain text double-entry accounting with 3rd party UI like Prudent. Entry point to plain text accounting 6079 🟢 5h",
+          "description": "Plain text double-entry accounting with 3rd party UI like Prudent. Entry point to plain text accounting 6095 🟢 4d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3910,11 +3909,11 @@
             "id": 16309,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T09:04:13Z",
-            "open_issues": 48,
+            "last_commit": "2026-12-27T19:36:04Z",
+            "open_issues": 62,
             "owner": "ledger",
             "repo": "ledger",
-            "stars": 6079,
+            "stars": 6095,
             "topics": [
               "accounting",
               "command-line-tool",
@@ -3933,7 +3932,7 @@
         {
           "node_type": "item",
           "title": "Home Asisstant",
-          "description": "Home automation hub which can be deployed on Raspberry Pi 92673 🟢 0m",
+          "description": "Home automation hub which can be deployed on Raspberry Pi 93505 🟢 28m",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3942,11 +3941,11 @@
             "id": 12888993,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T16:09:02Z",
-            "open_issues": 3767,
+            "last_commit": "2027-01-02T00:59:52Z",
+            "open_issues": 3933,
             "owner": "home-assistant",
             "repo": "core",
-            "stars": 92674,
+            "stars": 93527,
             "topics": [
               "asyncio",
               "hacktoberfest",
@@ -3963,7 +3962,7 @@
         {
           "node_type": "item",
           "title": "Home Bridge",
-          "description": "Lightweight server that emulates the iOS HomeKit API so you can work with smart home devices that do not support the HomeKit protocol. 25576 🟢 22h",
+          "description": "Lightweight server that emulates the iOS HomeKit API so you can work with smart home devices that do not support the HomeKit protocol. 25598 🟢 7h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3972,11 +3971,11 @@
             "id": 27388642,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T16:10:07Z",
-            "open_issues": 9,
+            "last_commit": "2027-01-01T06:52:31Z",
+            "open_issues": 6,
             "owner": "homebridge",
             "repo": "homebridge",
-            "stars": 25576,
+            "stars": 25598,
             "topics": [
               "hap",
               "homebridge",
@@ -3998,7 +3997,7 @@
         {
           "node_type": "item",
           "title": "n8n",
-          "description": "Node-based Workflow Automation Tool with visual editor. 212843 🟢 0m",
+          "description": "Node-based Workflow Automation Tool with visual editor. 216206 🟢 54m",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4007,11 +4006,11 @@
             "id": 193215554,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T16:10:07Z",
-            "open_issues": 1318,
+            "last_commit": "2027-01-01T17:05:06Z",
+            "open_issues": 1214,
             "owner": "n8n-io",
             "repo": "n8n",
-            "stars": 212853,
+            "stars": 216243,
             "topics": [
               "ai",
               "apis",
@@ -4040,7 +4039,7 @@
         {
           "node_type": "item",
           "title": "Huginn",
-          "description": "System for building agents that perform automated tasks for you online. Written in Ruby. 50687 🟢 20h",
+          "description": "System for building agents that perform automated tasks for you online. Written in Ruby. 50970 🟢 7h",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4049,11 +4048,11 @@
             "id": 8681349,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-12-01T17:54:20Z",
-            "open_issues": 690,
+            "last_commit": "2027-01-01T17:52:12Z",
+            "open_issues": 695,
             "owner": "huginn",
             "repo": "huginn",
-            "stars": 50687,
+            "stars": 50975,
             "topics": [
               "agent",
               "automation",
@@ -4072,7 +4071,7 @@
         {
           "node_type": "item",
           "title": "Beehive",
-          "description": "A flexible event/agent & automation system made with Go. 6484 🔴 3y",
+          "description": "A flexible event/agent & automation system made with Go. 6477 🔴 3y",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4085,7 +4084,7 @@
             "open_issues": 119,
             "owner": "muesli",
             "repo": "beehive",
-            "stars": 6484,
+            "stars": 6477,
             "topics": [
               "automation",
               "event-driven",
@@ -4099,7 +4098,7 @@
         {
           "node_type": "item",
           "title": "Kibitzr",
-          "description": "Tiny server to notify about (almost) anything in the web. 720 🟠 7mo",
+          "description": "Tiny server to notify about (almost) anything in the web. 720 🟠 8mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4132,7 +4131,7 @@
         {
           "node_type": "item",
           "title": "Portainer",
-          "description": "Container management tool. It allows anyone to deploy and manage containers without the need to write code. 38947 🟢 5h",
+          "description": "Container management tool. It allows anyone to deploy and manage containers without the need to write code. 39088 🟢 9d",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4141,11 +4140,11 @@
             "id": 59239347,
             "language": "TypeScript",
             "license": "Zlib",
-            "last_commit": "2026-12-02T08:57:56Z",
-            "open_issues": 778,
+            "last_commit": "2026-12-23T13:01:33Z",
+            "open_issues": 805,
             "owner": "portainer",
             "repo": "portainer",
-            "stars": 38947,
+            "stars": 39090,
             "topics": [
               "docker",
               "docker-compose",
@@ -4167,20 +4166,20 @@
         {
           "node_type": "item",
           "title": "Umbrel",
-          "description": "Either a docker image or OS that provides you with the most beautiful web interface to manage containerized web services. 12660 🟢 6d",
+          "description": "Either a docker image or OS that provides you with the most beautiful web interface to manage containerized web services. 12792 🟢 8d",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.",
+            "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.",
             "homepage": "https://umbrel.com",
             "id": 277621205,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-25T16:08:35Z",
-            "open_issues": 513,
+            "last_commit": "2026-12-24T10:34:44Z",
+            "open_issues": 556,
             "owner": "getumbrel",
             "repo": "umbrel",
-            "stars": 12660,
+            "stars": 12798,
             "topics": [
               "bitcoin",
               "docker",
@@ -4201,20 +4200,20 @@
         {
           "node_type": "item",
           "title": "Pterodactyl",
-          "description": "Game server management panel. It runs game servers in isolated containers while exposing a beautiful web UI to the users. 9569 🟢 1d",
+          "description": "Game server management panel. It runs game servers in isolated containers while exposing a beautiful web UI to the users. 9729 🟢 7h",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users.",
             "homepage": "https://pterodactyl.io",
             "id": 47508644,
-            "language": "PHP",
+            "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T20:23:23Z",
-            "open_issues": 195,
+            "last_commit": "2027-01-01T06:54:21Z",
+            "open_issues": 230,
             "owner": "pterodactyl",
             "repo": "panel",
-            "stars": 9569,
+            "stars": 9731,
             "topics": [
               "docker",
               "free",
@@ -4235,7 +4234,7 @@
         {
           "node_type": "item",
           "title": "Yacht",
-          "description": "A web interface for managing docker containers with an emphasis on templating to provide 1 click deployments. 61 🟠 3mo",
+          "description": "A web interface for managing docker containers with an emphasis on templating to provide 1 click deployments. 61 🟠 4mo",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4245,7 +4244,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-08-27T00:27:02Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "SelfhostedPro",
             "repo": "Yacht",
             "stars": 61,
@@ -4265,11 +4264,11 @@
             "id": 12228746,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2022-12-11T09:26:37Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-26T11:01:33Z",
+            "open_issues": 2,
             "owner": "sovereign",
             "repo": "sovereign",
-            "stars": 10584,
+            "stars": 10587,
             "topics": []
           },
           "first_seen": "2026-08-28T04:22:44.198Z"
@@ -4279,7 +4278,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T16:10:54.486Z",
+    "last_updated": "2027-01-02T01:15:04.846Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of \"only yours\" cloud services for everyday needs :black_flag:",
@@ -4287,11 +4286,11 @@
       "id": 203188450,
       "language": "Python",
       "license": null,
-      "last_commit": "2026-12-02T14:40:26Z",
+      "last_commit": "2027-01-01T14:33:16Z",
       "open_issues": 0,
       "owner": "Atarity",
       "repo": "deploy-your-own-saas",
-      "stars": 10231,
+      "stars": 10292,
       "topics": [
         "awesome",
         "awesome-list",
@@ -4300,7 +4299,7 @@
         "self-hosted"
       ]
     },
-    "original_repository_sha": "8194e0325897f109c714e80de1235cd925da1124",
+    "original_repository_sha": "3369f475e7a67eab173b1eba4f1ca464c6e4467d",
     "enhanced_repository": "enhansome/enhansome-deploy-your-own-saas",
     "enhanced_repository_description": null,
     "title": "Awesome deploy your own saas with stars"
